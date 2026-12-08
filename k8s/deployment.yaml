@@ -47,8 +47,9 @@ spec:
                   name: app-secret
                   key: API_KEY
           readinessProbe:
-            tcpSocket:
-              port: http
+            httpGet:
+              path: /healthz
+              port: 8080
             periodSeconds: 5
             failureThreshold: 3
           livenessProbe:
