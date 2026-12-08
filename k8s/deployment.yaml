@@ -38,7 +38,7 @@ spec:
               valueFrom:
                 configMapKeyRef:
                   name: notes-config
-                  key: PORT
+                  key: GREETING
             - name: GREETING
               value: "Salem"
             - name: API_KEY
